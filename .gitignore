@@ -1,0 +1,22 @@
+# secrets and local config
+.env
+.env.*
+*.pem
+*.key
+secrets/
+# local state and data
+*.db
+*.sqlite
+*.log
+state/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+site/
+site_preview/
